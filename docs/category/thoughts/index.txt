@@ -11,46 +11,51 @@
    order.
      * $>
 
-[9]redavni, building my own ADE
+[9]Letting go of code
+       Dec 04, 2025
+       5.4KB
+     * $>
+
+[10]redavni, building my own ADE
        Sep 01, 2026
        12KB
      * $>
 
-[10]Developer supports are important
+[11]Developer supports are important
        Aug 05, 2026
        11KB
      * $>
 
-[11]Invisible mentoring
+[12]Invisible mentoring
        Jun 25, 2026
        6.5KB
      * $>
 
-[12]Building my own productivity setup with AI
+[13]Building my own productivity setup with AI
        Jun 01, 2026
        8.0KB
      * $>
 
-[13]The quiet bloat of AI documentation
+[14]The quiet bloat of AI documentation
        Apr 05, 2026
        3.6KB
      * $>
 
-[14]Letting work be less emotionally expensive
+[15]Letting work be less emotionally expensive
        Feb 25, 2026
        5.3KB
      * $>
 
-[15]The web got boring, didn't it?
+[16]The web got boring, didn't it?
        Jul 21, 2025
        3.1KB
      * $>
 
-[16]Working with LFL on something new
+[17]Working with LFL on something new
        Nov 15, 2022
        6.0KB
 
-   [17]< Categories  |  [18]< Home
+   [18]< Categories  |  [19]< Home
      *
      *
      *
@@ -62,8 +67,8 @@
 
 
     This page maintained by the webmaster --
-    [19]me@gnikyt.com  |  [20]Sign my guestbook
-    Last updated 05-Nov-2026. Best viewed in Netscape Navigator 4.0 at
+    [20]me@gnikyt.com  |  [21]Sign my guestbook
+    Last updated 04-Dec-2026. Best viewed in Netscape Navigator 4.0 at
     800x600.
 
 References
@@ -76,15 +81,16 @@ References
    6. https://linkedin.com/in/gnikyt
    7. file:///assets/files/cv.pdf
    8. file:///rss.xml
-   9. file:///redavni
-  10. file:///developer-supports-are-important
-  11. file:///invisible-mentoring
-  12. file:///building-my-own-productivity-setup-with-ai
-  13. file:///overloaded-ai-documentation
-  14. file:///removing-emotion-from-work
-  15. file:///the-lost-web
-  16. file:///archive/joint-venture-lfl
-  17. file:///category
-  18. file:///
-  19. mailto:me@gnikyt.com
-  20. https://github.com/gnikyt/gnikyt.github.io/issues
+   9. file:///letting-go-of-code
+  10. file:///redavni
+  11. file:///developer-supports-are-important
+  12. file:///invisible-mentoring
+  13. file:///building-my-own-productivity-setup-with-ai
+  14. file:///overloaded-ai-documentation
+  15. file:///removing-emotion-from-work
+  16. file:///the-lost-web
+  17. file:///archive/joint-venture-lfl
+  18. file:///category
+  19. file:///
+  20. mailto:me@gnikyt.com
+  21. https://github.com/gnikyt/gnikyt.github.io/issues

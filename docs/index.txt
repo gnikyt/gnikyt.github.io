@@ -14,166 +14,171 @@
        Size
      * $>
 
-[9]Shopify value objects for Go, v2
+[9]Letting go of code
+       Dec 04, 2025
+       5.4KB
+     * $>
+
+[10]Shopify value objects for Go, v2
        Oct 13, 2026
        7.6KB
      * $>
 
-[10]redavni, building my own ADE
+[11]redavni, building my own ADE
        Sep 01, 2026
        12KB
      * $>
 
-[11]A dashboard for cq
+[12]A dashboard for cq
        Aug 17, 2026
        11KB
      * $>
 
-[12]Developer supports are important
+[13]Developer supports are important
        Aug 05, 2026
        11KB
      * $>
 
-[13]Invisible mentoring
+[14]Invisible mentoring
        Jun 25, 2026
        6.5KB
      * $>
 
-[14]Why composition over configuration for cq?
+[15]Why composition over configuration for cq?
        Jun 24, 2026
        20KB
      * $>
 
-[15]Building my own productivity setup with AI
+[16]Building my own productivity setup with AI
        Jun 01, 2026
        8.0KB
      * $>
 
-[16]cq release updates
+[17]cq release updates
        Apr 30, 2026
        1.5KB
      * $>
 
-[17]The quiet bloat of AI documentation
+[18]The quiet bloat of AI documentation
        Apr 05, 2026
        3.6KB
      * $>
 
-[18]Letting work be less emotionally expensive
+[19]Letting work be less emotionally expensive
        Feb 25, 2026
        5.3KB
      * $>
 
-[19]Introducing cq
+[20]Introducing cq
        Feb 11, 2026
        12KB
      * $>
 
-[20]Catching Shopify variant metafield updates
+[21]Catching Shopify variant metafield updates
        Aug 08, 2025
        2.0KB
      * $>
 
-[21]The web got boring, didn't it?
+[22]The web got boring, didn't it?
        Jul 21, 2025
        3.1KB
      * $>
 
-[22]Shopify value objects for Go
+[23]Shopify value objects for Go
        Jul 15, 2025
        8.8KB
      * $>
 
-[23]Building a tiny template engine in Bash
+[24]Building a tiny template engine in Bash
        May 22, 2025
        4.1KB
      * $>
 
-[24]Keeping goroutines under Shopify API limits
+[25]Keeping goroutines under Shopify API limits
        Apr 10, 2025
        15KB
      * $>
 
-[25]Showing product HTML in Shopify checkout
+[26]Showing product HTML in Shopify checkout
        May 10, 2024
        14KB
      * $>
 
-[26]Testing Shopify apps with Prisma, Jest, and MySQL
+[27]Testing Shopify apps with Prisma, Jest, and MySQL
        Mar 28, 2024
        6.6KB
      * $>
 
-[27]Getting Shopify checkout extensions talking to your backend
+[28]Getting Shopify checkout extensions talking to your backend
        Feb 27, 2024
        3.1KB
      * $>
 
-[28]Type definitions without emitting JavaScript
+[29]Type definitions without emitting JavaScript
        Feb 07, 2024
        3.4KB
      * $>
 
-[29]Testing Shopify Remix with Prisma and Jest
+[30]Testing Shopify Remix with Prisma and Jest
        Jan 10, 2024
        8.8KB
      * $>
 
-[30]Running WP Local through WSL
+[31]Running WP Local through WSL
        Dec 07, 2023
        5.6KB
      * $>
 
-[31]Keeping Shopify themes versioned with GitHub Actions
+[32]Keeping Shopify themes versioned with GitHub Actions
        May 20, 2022
        2.5KB
      * $>
 
-[32]Adding multi-tenant support to Shopify Node apps
+[33]Adding multi-tenant support to Shopify Node apps
        Nov 15, 2021
        10KB
      * $>
 
-[33]A simple Git release branch flow
+[34]A simple Git release branch flow
        Mar 10, 2021
        3.4KB
      * $>
 
-[34]Laravel Shopify got featured by Shopify
+[35]Laravel Shopify got featured by Shopify
        Mar 04, 2021
        1.7KB
      * $>
 
-[35]An async Shopify API helper for Python
+[36]An async Shopify API helper for Python
        Jun 29, 2020
        4.0KB
      * $>
 
-[36]Meet Laravel Shopify
+[37]Meet Laravel Shopify
        Aug 09, 2017
        2.6KB
      * $>
 
-[37]Running WordPress inside Docker
+[38]Running WordPress inside Docker
        Jun 15, 2017
        3.6KB
      * $>
 
-[38]A whitelist helper for shopify_app
+[39]A whitelist helper for shopify_app
        Nov 26, 2016
        1.5KB
      * $>
 
-[39]A cleaner way to test with shopify_app
+[40]A cleaner way to test with shopify_app
        Jun 21, 2016
        2.3KB
      * $>
 
-[40]Wiring Liquid drops into a tiny Sinatra app
+[41]Wiring Liquid drops into a tiny Sinatra app
        Oct 15, 2015
        3.7KB
 
-   [41]Categories >  |  [42]Archive >
+   [42]Categories >  |  [43]Archive >
      *
      *
      *
@@ -185,8 +190,8 @@
 
 
     This page maintained by the webmaster --
-    [43]me@gnikyt.com  |  [44]Sign my guestbook
-    Last updated 05-Nov-2026. Best viewed in Netscape Navigator 4.0 at
+    [44]me@gnikyt.com  |  [45]Sign my guestbook
+    Last updated 04-Dec-2026. Best viewed in Netscape Navigator 4.0 at
     800x600.
 
 References
@@ -199,39 +204,40 @@ References
    6. https://linkedin.com/in/gnikyt
    7. file:///assets/files/cv.pdf
    8. file:///rss.xml
-   9. file:///shopify-value-objects-go-v2
-  10. file:///redavni
-  11. file:///cq-dashboard
-  12. file:///developer-supports-are-important
-  13. file:///invisible-mentoring
-  14. file:///cq-why-composition
-  15. file:///building-my-own-productivity-setup-with-ai
-  16. file:///more-cq-updates
-  17. file:///overloaded-ai-documentation
-  18. file:///removing-emotion-from-work
-  19. file:///new-cq-release
-  20. file:///shopify-variant-metafield-webhooks
-  21. file:///the-lost-web
-  22. file:///shopify-value-objects-go
-  23. file:///building-bash-template-engine
-  24. file:///handling-shopify-api-limits-goroutines
-  25. file:///shopify-checkout-ui-product-html
-  26. file:///prisma-jest-mysql-testing
-  27. file:///generate-type-definitions-without-emitting-js
-  28. file:///type-definitions-without-emitting
-  29. file:///shopify-remix-prisma-and-jest
-  30. file:///wplocal-with-wsl
-  31. file:///shopify-github-action-versioning
-  32. file:///shopify-node-app-custom-multi-tenant
-  33. file:///git-release-branches
-  34. file:///laravel-shopify-featured-shopify-blog
-  35. file:///async-shopify-api-for-python
-  36. file:///introducing-shopify-for-laravel
-  37. file:///wordpress-under-docker
-  38. file:///shopify-app-whitelist-gem
-  39. file:///testing-with-shopify-app
-  40. file:///activerecord-and-liquid-drops-with-sinatra
-  41. file:///category
-  42. file:///archive
-  43. mailto:me@gnikyt.com
-  44. https://github.com/gnikyt/gnikyt.github.io/issues
+   9. file:///letting-go-of-code
+  10. file:///shopify-value-objects-go-v2
+  11. file:///redavni
+  12. file:///cq-dashboard
+  13. file:///developer-supports-are-important
+  14. file:///invisible-mentoring
+  15. file:///cq-why-composition
+  16. file:///building-my-own-productivity-setup-with-ai
+  17. file:///more-cq-updates
+  18. file:///overloaded-ai-documentation
+  19. file:///removing-emotion-from-work
+  20. file:///new-cq-release
+  21. file:///shopify-variant-metafield-webhooks
+  22. file:///the-lost-web
+  23. file:///shopify-value-objects-go
+  24. file:///building-bash-template-engine
+  25. file:///handling-shopify-api-limits-goroutines
+  26. file:///shopify-checkout-ui-product-html
+  27. file:///prisma-jest-mysql-testing
+  28. file:///generate-type-definitions-without-emitting-js
+  29. file:///type-definitions-without-emitting
+  30. file:///shopify-remix-prisma-and-jest
+  31. file:///wplocal-with-wsl
+  32. file:///shopify-github-action-versioning
+  33. file:///shopify-node-app-custom-multi-tenant
+  34. file:///git-release-branches
+  35. file:///laravel-shopify-featured-shopify-blog
+  36. file:///async-shopify-api-for-python
+  37. file:///introducing-shopify-for-laravel
+  38. file:///wordpress-under-docker
+  39. file:///shopify-app-whitelist-gem
+  40. file:///testing-with-shopify-app
+  41. file:///activerecord-and-liquid-drops-with-sinatra
+  42. file:///category
+  43. file:///archive
+  44. mailto:me@gnikyt.com
+  45. https://github.com/gnikyt/gnikyt.github.io/issues

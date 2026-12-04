@@ -1,0 +1,100 @@
+                              Letting go of code /
+
+   Dec 04, 2025  --  5.4KB
+   [1]#thoughts
+
+   It took me a long time to let go of the code in the presence of AI.
+   I've been coding for a long time. I'm a bit of a dinosaur by today's
+   standards in that regard, tinkering since 1999. I've always crafted
+   everything by hand, from the planning to the POCs to the
+   implementation. Done the way I wanted it done, how I planned it, in my
+   way.
+
+   That shift was already happening long before AI showed up. As I
+   traversed through my career in various stages, I was doing less and
+   less code anyways. These days, I manage, delegate, communicate, plan,
+   and architect. Code is still part of my toolkit. It's part of my
+   planning and architecting, but I am no longer the one who produces it,
+   whether that's another dev or the AI.
+
+   Writing the code was never the problem. You're not paid to write code,
+   in a sense, you're paid to produce solutions and results. A client
+   doesn't care that you used X method, Y pattern, or Z language/stack to
+   accomplish this. It's no different than buying a vehicle. Most people
+   don't care or understand whether it's a unibody build or a
+   body-on-frame chassis, whether the wheels are 17" vs 16", whether the
+   engine is a V6 or a four-cylinder. They just care about the result and
+   the finish of the vehicle meeting their needs, not the layers that
+   produce the vehicle itself.
+
+   That's all different these days. No one really needs to write code
+   anymore, and in my opinion, anyone who says they do is kidding
+   themselves or hasn't taken the chance to actually utilize it in their
+   day-to-day.
+
+   What was hard to let go wasn't the code itself. It was the crafting of
+   it, by hand, like a sculptor or an artist. I had decades of knowledge
+   of various processes, languages, stacks, frameworks, principles,
+   patterns, and more, all painstakingly self-taught and applied, relying
+   on my critical thinking and planning skills to take what's in my head
+   and have the code produce it in that manner. That loop between what was
+   in my head and what my hands built, that was the part I loved. Letting
+   go of that felt like giving away the best part of the job.
+
+   AI, though, has definitely accelerated this. That acceleration was
+   quick, wow. Close to three years ago, Claude, for example, only had
+   knowledge of data up to August 2023 and couldn't reach the internet,
+   and it would tell you as much in its responses if you used it back
+   then. Today? AI is leaps and bounds beyond that, and just keeps growing
+   in such a short period of time. I remember two summers ago talking to
+   my upline about the progress of AI adoption in our organization, and I
+   was, at the time, pretty adamant that AI was just not there yet. Even
+   with the best plans it still made mistakes, steered off course, used
+   incorrect methods, produced bugs, and I voiced that clearly. Fast
+   forward to today, and my stance on this has done a 180. AI can do it
+   now. If you're not adapting to using AI in your day-to-day, you will
+   fall behind, no matter how tightly you grip the idea that the code is
+   yours. You too need to let go.
+
+   The counterargument these days is the same as before: slop, makes
+   mistakes, doesn't do X/Y/Z correctly, and so on. This has not been my
+   case, because I use it as a tool, not as a brain. Too many developers
+   are falling into the trap of removing themselves, their thoughts and
+   mind, from the process. You're still the key cog in the machine that
+   makes it work. You must do the upfront, detailed planning to get a
+   proper execution, think it through, the edge cases, the side effects,
+   the end-to-end vision, very verbosely, and AI will execute it to your
+   vision. Developers who fail to do that, by simply giving AI a basic
+   couple-sentence prompt, are setting themselves up for failure, as the
+   AI is now the brains. I have yet, in the last year, to see AI fail one
+   of my plans. You still need to do the work.
+
+   That work is where a lot of my days are spent now. I have a whole
+   "Claude OS" setup, full of helpful automations for my day, my week, and
+   so on. Skills that do things in my style, my way of crafting.
+   Instructions that nail down what I expect from each project in Claude.
+   Automations that streamline what I need to do for the day, what my
+   outlook for the week is, what I need to follow up on, what I missed,
+   reports it crafts, and so on. The setup only works because the thinking
+   is already in it. The skills and instructions carry my standards, my
+   way of doing things, so Claude executes in my style instead of
+   inventing its own. But my work these days as a lead is mostly
+   client-facing: lots of technical planning, documents, presentations,
+   communications, management, ticket creation, and more. Claude helps
+   streamline that, but I am still the source, the brains, the architect
+   of it all.
+
+   Overall, it was hard to let go of the code, but at the same time it
+   also opened my mind up to what I really provided the whole time, from
+   1999 to now, and that was solutions. Code was there from the beginning,
+   and it's what helped me become such a great architect today, because
+   I've been through the trenches of a multitude of projects of various
+   types in completely different business entities, small to enterprise.
+   I've gained that experience of how to plan my code and how to utilize
+   various types of patterns in those plans. All that is still with me...
+   it's just that now the AI implements the code instead of me. And I'm at
+   peace with that now.
+
+References
+
+   1. /category/thoughts
