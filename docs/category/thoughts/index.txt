@@ -13,7 +13,7 @@
 
 [9]Letting go of code
        Dec 04, 2025
-       5.4KB
+       7.3KB
      * $>
 
 [10]redavni, building my own ADE
@@ -68,7 +68,7 @@
 
     This page maintained by the webmaster --
     [20]me@gnikyt.com  |  [21]Sign my guestbook
-    Last updated 04-Dec-2026. Best viewed in Netscape Navigator 4.0 at
+    Last updated 08-Dec-2026. Best viewed in Netscape Navigator 4.0 at
     800x600.
 
 References
