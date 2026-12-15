@@ -24,7 +24,7 @@ You can reach me several ways &mdash; through [me@gnikyt.com](mailto:me@gnikyt.c
 
 ## Pinned Open Source
 
-*View [my Github](https://github.com/gnikyt) for more*.
+*View [my Github](https://github.com/gnikyt) for more*. Some of my past work such as *Laravel Shopify* and *Basic Shopify API* were popular and featured on Shopify's own developer docs. I have since passed these projects on to others.
 
 - [cq](https://github.com/gnikyt/cq) - Golang; A function-based composible queue.
 - [shopifysemaphore](https://github.com/gnikyt/shopifysemaphore) - Golang; A Semaphore implementation accounting for GraphQL API limits.

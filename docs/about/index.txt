@@ -40,7 +40,9 @@ My Rundown
 
 Pinned Open Source
 
-   View [4]my Github for more.
+   View [4]my Github for more. Some of my past work such as Laravel
+   Shopify and Basic Shopify API were popular and featured on Shopify's
+   own developer docs. I have since passed these projects on to others.
      * [5]cq - Golang; A function-based composible queue.
      * [6]shopifysemaphore - Golang; A Semaphore implementation accounting
        for GraphQL API limits.

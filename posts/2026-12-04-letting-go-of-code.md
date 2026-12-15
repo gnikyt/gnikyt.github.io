@@ -8,7 +8,7 @@ category: thoughts
 
 It took me a long time to let go of the code in the presence of AI.
 
-I've been coding for a long time. A bit of a dinosaur by today's standards, having started tinkering back in 1999. For most of my career, I've always done things by hand. From planning and proof of concepts to implementation, I wanted to craft everything myself. My way, according to my plans, with the approaches and patterns I believed were right.
+I've been coding for a long time. A bit of a dinosaur by today's standards. For most of my career, I've always done things by hand. From planning and proof of concepts to implementation, I wanted to craft everything myself. My way, according to my plans, with the approaches and patterns I believed were right.
 
 But that shift was already happening long before AI came along.
 
